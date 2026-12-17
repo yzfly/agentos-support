@@ -1,0 +1,20 @@
+name: 报告普通使用问题
+description: 描述安装、桌面或日常任务中的问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容公开。安全问题请从 Security 页面私报。请去除账户名、路径、凭据及其他敏感信息。
+  - type: input
+    id: version
+    attributes:
+      label: AgentOS 版本、主机发行版与 QEMU 版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 从哪一步开始出现问题
+      description: 写明最短复现步骤、预期结果、实际表现和是否能恢复。仅附脱敏片段。
+    validations:
+      required: true

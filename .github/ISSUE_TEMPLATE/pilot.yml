@@ -1,0 +1,28 @@
+name: 报名参加独立试用
+description: 首次接触 AgentOS，在干净 Linux x86_64 主机上试用
+title: "[试用] "
+body:
+  - type: markdown
+    attributes:
+      value: 这是一条公开报名。不要写入真实姓名、联系方式、设备标识、网络地址或日志。
+  - type: checkboxes
+    id: readiness
+    attributes:
+      label: 试用条件
+      options:
+        - label: 我没有参与过 AgentOS 开发，可以仅按手册独立操作。
+          required: true
+        - label: 我可以使用干净的 Linux x86_64 桌面、普通账户与 QEMU。
+          required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 系统发行版、QEMU 版本和屏幕分辨率
+      placeholder: 例如 Ubuntu 24.04，QEMU 8.2，1920×1080
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: 方便参加的时间段
+      placeholder: 例如周末下午
