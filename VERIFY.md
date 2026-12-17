@@ -10,3 +10,13 @@
 4. 若指纹、签名、版本或文件校验不符，请停止安装并通过[私密报告入口](https://github.com/yzfly/agentos-support/security/advisories/new)反馈。
 
 [OpenSSH 验签参数与信任文件说明](https://man.openbsd.org/ssh-keygen.1)
+
+## 使用验签工具
+
+[公开工具源码](https://github.com/yzfly/AgentOS/blob/main/tools/agentos-release.py)支持在离线 Linux 主机上运行。准备 Python 3.10 或更高版本、OpenSSH 和从可信渠道核对过的工具副本。正式发行后，先按上面的步骤独立核对公钥。把以下命令中的两个占位符替换为已核验的完整指纹和版本号。
+
+```sh
+python3 -IB agentos-release.py verify agentos-release.pub 'SHA256:独立核对的指纹' '完整版本号' SHA256SUMS
+```
+
+同一目录下要有 SHA256SUMS.sig 和清单列出的所有文件。工具会核对指定版本的 ISO、Start 启动包以及清单中的其他条目。当前没有正式公钥或可供安装的签名版本。

@@ -2,6 +2,8 @@
 
 **Agent 原生，以人为本。**  
 Agent-Native. Human-Centered.
+[源码与桌面截图](https://github.com/yzfly/AgentOS) · [离线示例](https://github.com/yzfly/AgentOS/blob/main/examples/offline.py) · [首版验收进度](https://github.com/yzfly/AgentOS/blob/main/PREVIEW-1.md)
+
 
 AgentOS 在探索一个问题。人能否只用一句话开始一项电脑任务，让 Agent 去查资料、编程和执行，同时始终能看见依据、修改判断、带走结果？
 
